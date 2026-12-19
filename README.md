@@ -64,6 +64,7 @@ $env:Path = 'E:\新建文件夹;E:\02_软件\git\Git\cmd;' + $env:Path
 - 公网网址：<https://ry12gh.github.io/>
 - GitHub 仓库：<https://github.com/Ry12gh/Ry12gh.github.io>
 - 发布分支：`main`（里面是生成的网页，不要手动改；下次发布会覆盖）
+- 源码备份分支：`source`（Hexo 源文件；不含 `node_modules` 和生成的 `public`）
 - 博客源文件：本机 `hexo-blog` 目录
 - 部署插件：`hexo-deployer-git`
 - 认证方式：已添加本机 SSH 公钥 `Hexo Blog Deploy` 到 GitHub
