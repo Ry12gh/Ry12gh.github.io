@@ -1,0 +1,14 @@
+menu:
+  Home: /
+  Archives: /archives/
+  About: /about/
+
+subtitle: 记录 · 分享 · 思考
+excerpt_link: 阅读全文
+rss:
+
+widgets:
+  - category
+  - tagcloud
+  - archive
+  - recent_posts
