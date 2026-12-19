@@ -48,7 +48,7 @@ hexo generate
 ## 站点设置
 
 - 站点标题、作者、语言等：`_config.yml`
-- 主题菜单和样式：`_config.landscape.yml`
+- 主题菜单、封面和配色：`_config.butterfly.yml`
 - 文章源文件：`source/_posts/`
 - 独立页面：`source/` 下的对应目录
 

@@ -20,7 +20,7 @@ Ciallo～(∠・ω< )⌒☆
 
 - 使用 [Hexo](https://hexo.io/zh-cn/) 生成静态页面
 - 文章使用 Markdown 编写
-- 目前使用 Hexo 官方默认的 Landscape 主题
+- 目前使用 Butterfly 主题
 
 ## 接下来
 
