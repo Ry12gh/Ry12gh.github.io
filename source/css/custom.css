@@ -1,0 +1,97 @@
+/* 头像先留空：等收到头像后再移除这条规则并设置 avatar.img */
+.avatar-img {
+  display: none !important;
+}
+
+/* GitHub 按钮已经能跳转，侧栏里同一个 GitHub 小图标就不再重复显示 */
+.card-info-social-icons {
+  display: none !important;
+}
+
+/* 首页大图：把标题做成左侧浅色卡片，给人物插画让出视线 */
+#page-header.full_page {
+  background-position: center 30%;
+}
+
+/* 文章页和关于页的头图往上取景，避免只裁到人物身体 */
+#page-header.post-bg,
+#page-header.not-home-page {
+  background-position: center 24%;
+}
+
+#page-header.full_page:before {
+  background: linear-gradient(180deg, rgba(55, 32, 50, 0.08), rgba(255, 246, 250, 0.08));
+}
+
+[data-theme="dark"] #web_bg {
+  background: linear-gradient(135deg, #19141f 0%, #121a22 55%, #21161d 100%) !important;
+}
+
+#page-header.full_page #site-info {
+  top: 34%;
+  left: 6vw;
+  width: 360px !important;
+  max-width: 86vw;
+  padding: 26px 34px 28px !important;
+  text-align: left;
+  background: rgba(255, 248, 251, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(92, 52, 79, 0.22);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+#page-header.full_page #site-title {
+  margin-bottom: 4px;
+  color: #633a52 !important;
+  font-size: 2.3em;
+  letter-spacing: 0.1em;
+  text-shadow: none;
+}
+
+#page-header.full_page #site-subtitle {
+  min-height: 1.7em;
+  color: #a45f80 !important;
+  font-size: 1.15em;
+  font-weight: 500;
+  text-shadow: none;
+}
+
+[data-theme="dark"] #page-header.full_page #site-info {
+  background: rgba(31, 24, 35, 0.84);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+[data-theme="dark"] #page-header.full_page #site-title {
+  color: #ffe1ec !important;
+}
+
+[data-theme="dark"] #page-header.full_page #site-subtitle {
+  color: #efb0c8 !important;
+}
+
+@media screen and (max-width: 768px) {
+  #page-header.full_page #site-info {
+    top: 30%;
+    left: 7vw;
+    width: calc(86vw) !important;
+    padding: 20px 22px !important;
+  }
+
+  #page-header.full_page #site-title {
+    font-size: 1.8em;
+  }
+}
+
+/* 关于页上的 Q 版插画 */
+.about-art-wrap {
+  margin: 28px 0 8px;
+  text-align: center;
+}
+
+.about-chibi {
+  width: min(280px, 76%);
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(190, 126, 152, 0.2);
+}

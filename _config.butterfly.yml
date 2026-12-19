@@ -1,0 +1,163 @@
+# Butterfly 主题的本地覆盖配置（未写的项沿用主题默认值）
+
+nav:
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  关于: /about/ || fas fa-user
+
+social:
+  fab fa-github: https://github.com/Ry12gh || GitHub || "#d06b8e"
+
+code_blocks:
+  theme: light
+  macStyle: true
+  copy: true
+  language: true
+  shrink: false
+
+# 图片与背景
+disable_top_img: false
+default_top_img: /images/hero.jpg
+index_img: /images/hero.jpg
+archive_img: /images/hero.jpg
+tag_img: /images/hero.jpg
+category_img: /images/hero.jpg
+footer_img: false
+background: "linear-gradient(135deg, #fff8fb 0%, #f8f5fc 46%, #eef9fc 100%)"
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /images/hero.jpg
+    - /images/cover-welcome.jpg
+    - /images/cover-hexo-guide.jpg
+
+# 头像先留空，图片由自定义样式隐藏，等收到头像后再设置
+avatar:
+  img: ""
+  effect: false
+
+# 首页
+index_site_info_top: 38%
+index_top_img_height: 80vh
+
+subtitle:
+  enable: true
+  effect: true
+  source: false
+  typed_option:
+    startDelay: 300
+    typeSpeed: 85
+    backSpeed: 35
+    backDelay: 2200
+    loop: true
+  sub:
+    - "非连续存在～美好的每一天"
+    - "我们的头脑比天空更辽阔"
+    - "可爱的世界和可爱的你！……"
+    - "Ciallo～(∠・ω< )⌒☆"
+    - "reverie，your ivy"
+
+index_layout: 3
+index_post_content:
+  method: 1
+  length: 500
+
+# 页脚与侧栏
+footer:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: false
+  custom_text: "reverie，your ivy"
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  card_author:
+    enable: true
+    description: "我们的头脑比天空更辽阔。"
+    button:
+      enable: true
+      icon: fab fa-github
+      text: GitHub
+      link: https://github.com/Ry12gh
+  card_announcement:
+    enable: true
+    content: "可爱的世界和可爱的你！…… 欢迎来到 ryi 的小站。"
+  card_recent_post:
+    enable: true
+    limit: 4
+  card_categories:
+    enable: false
+  card_tags:
+    enable: false
+  card_archives:
+    enable: false
+  card_post_series:
+    enable: false
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+
+# 阅读体验与开关
+readmode: true
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+
+post_copyright:
+  enable: false
+
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
+share:
+  use:
+
+# 配色：取自插画里的樱花粉、天空蓝和暖白
+theme_color:
+  enable: true
+  main: "#e58aa8"
+  paginator: "#86bfe0"
+  button_hover: "#cf6b8e"
+  text_selection: "#f4bfd2"
+  link_color: "#d26488"
+  meta_color: "#8d7c84"
+  hr_color: "#f3c8d8"
+  code_foreground: "#d05d84"
+  code_background: "rgba(229, 138, 168, .10)"
+  toc_color: "#d26488"
+  blockquote_padding_color: "#eba3ba"
+  blockquote_background_color: "rgba(244, 191, 210, .22)"
+  scrollbar_color: "#e7adc1"
+  meta_theme_color_light: "ffffff"
+  meta_theme_color_dark: "#1b161a"
+
+display_mode: light
+enter_transitions: true
+
+# 图标、字体和交互脚本全部随站点本地提供，不依赖外部 CDN
+CDN:
+  internal_provider: local
+  third_party_provider: local
+
+inject:
+  head:
+    - '<link rel="stylesheet" href="/css/custom.css">'

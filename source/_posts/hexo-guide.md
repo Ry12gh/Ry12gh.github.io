@@ -6,6 +6,8 @@ tags:
   - 教程
 categories:
   - 建站
+description: 记录 Hexo 日常写作、预览、生成和发布的常用命令。
+cover: /images/cover-hexo-guide.jpg
 ---
 
 这篇记录 Hexo 日常写作和预览最常用的几条命令。

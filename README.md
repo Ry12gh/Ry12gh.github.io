@@ -1,6 +1,6 @@
-# 我的 Hexo 博客
+# ryi 的 Hexo 博客
 
-使用 [Hexo](https://hexo.io/zh-cn/) 搭建的个人博客，当前使用官方默认主题 Landscape。
+使用 [Hexo](https://hexo.io/zh-cn/) 搭建的个人博客，当前使用 Butterfly 主题，整体是取自动漫插画的粉蓝浅色系。
 
 **公网地址：<https://ry12gh.github.io/>**
 
@@ -39,11 +39,24 @@ cd C:\Users\Test\Documents\deepseek-harness\default-workspace\hexo-blog
 | 想改什么 | 文件 |
 |---|---|
 | 博客标题、副标题、作者、语言、网址 | `_config.yml` |
-| 主题菜单、小工具、"阅读全文"文字 | `_config.landscape.yml` |
+| 主题首页、封面、侧栏、配色、轮播句子 | `_config.butterfly.yml` |
+| 首页标题卡、头像隐藏、关于页插画样式 | `source/css/custom.css` |
 | 文章 | `source/_posts/*.md` |
 | 关于页 | `source/about/index.md` |
+| 配图 | `source/images/` |
 
-当前标题、作者是通用占位（`我的博客`、`博主`），可在 `_config.yml` 中改成自己的。
+当前站点标题为 `ryi的博客`，作者为 `ryi`。头像暂时留空隐藏；等收到头像后，设置 `_config.butterfly.yml` 的 `avatar.img`，并移除 `source/css/custom.css` 开头隐藏 `.avatar-img` 的规则。
+
+## 当前配图
+
+配图都来自本机 `E:\03_资料\RyiLiora\图像`，只复制了后缀正确的 JPEG 副本，原图未改动：
+
+- `source/images/hero.jpg`：首页大背景，原文件 `47838BC01FEA9515C74ECA5A9827A6CE.png`
+- `source/images/cover-welcome.jpg`：欢迎帖封面，原文件 `36A9829C3A85965CFBE8549DE720E25A.png`
+- `source/images/cover-hexo-guide.jpg`：Hexo 常用命令封面，原文件 `08323EC8DDB3FD6E766DA5BE920899B5.png`
+- `source/images/about-chibi.jpg`：关于页 Q 版插画，原文件 `EACCF7A5595973F924F166965B0E50F8.png`
+
+主题使用 Butterfly 5.7.3；图标和交互脚本由 `hexo-butterfly-extjs` 随站点本地提供，不依赖外部 CDN。
 
 ## 发布到公网
 
