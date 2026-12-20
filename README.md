@@ -45,7 +45,7 @@ cd C:\Users\Test\Documents\deepseek-harness\default-workspace\hexo-blog
 | 关于页 | `source/about/index.md` |
 | 配图 | `source/images/` |
 
-当前站点标题为 `ryi的博客`，作者为 `ryi`。头像暂时留空隐藏；等收到头像后，设置 `_config.butterfly.yml` 的 `avatar.img`，并移除 `source/css/custom.css` 开头隐藏 `.avatar-img` 的规则。
+当前站点标题为 `Ryi的博客`，作者为 `ryi`。头像暂时留空隐藏；等收到头像后，设置 `_config.butterfly.yml` 的 `avatar.img`，并移除 `source/css/custom.css` 开头隐藏 `.avatar-img` 的规则。
 
 ## 当前配图
 

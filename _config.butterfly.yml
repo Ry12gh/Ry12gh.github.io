@@ -96,7 +96,7 @@ aside:
       link: https://github.com/Ry12gh
   card_announcement:
     enable: true
-    content: "可爱的世界和可爱的你！…… 欢迎来到 ryi 的小站。"
+    content: "可爱的世界和可爱的你！……"
   card_recent_post:
     enable: true
     limit: 4
