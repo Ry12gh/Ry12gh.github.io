@@ -72,9 +72,20 @@ $env:Path = 'E:\新建文件夹;E:\02_软件\git\Git\cmd;' + $env:Path
 & 'E:\新建文件夹\node.exe' '.\node_modules\hexo\bin\hexo' deploy
 ```
 
+## 在手机上写文章（Qexo）
+
+手机打开 **<https://qexo-ryi.wsq127.top/login/>**，用 `ryi` 账号登录后就可以新建、编辑、上传图片和发布文章。登录密码只保存在本机工作区的 `qexo-local-access.json`，不要提交到公开仓库。
+
+Qexo 通过 Cloudflare Tunnel `qexo-ryi` 连接到这台电脑上运行的后台服务，再用 `source` 分支的 GitHub Actions 自动生成并发布新域名。保存或删除文章后通常等几十秒到一分钟，再刷新 <https://ryi.wsq127.top/> 就能看到结果。
+
+Qexo 和隧道依赖这台电脑保持开机且不休眠。如果重启后打不开后台，双击工作区上一级目录（`default-workspace`）里的 **`start-qexo.cmd`** 恢复启动；日志在 `qexo-logs/`。
+
 ## 部署配置
 
 - 公网网址：<https://ryi.wsq127.top/>
+- 自定义域名：`ryi.wsq127.top`（Cloudflare DNS 仅 DNS CNAME 到 `ry12gh.github.io`，GitHub Pages 已强制 HTTPS）
+- 自动部署：`source` 分支的 `.github/workflows/deploy.yml` 推送到 `main`
+- 手机后台：<https://qexo-ryi.wsq127.top/login/>
 - GitHub 仓库：<https://github.com/Ry12gh/Ry12gh.github.io>
 - 发布分支：`main`（里面是生成的网页，不要手动改；下次发布会覆盖）
 - 源码备份分支：`source`（Hexo 源文件；不含 `node_modules` 和生成的 `public`）
