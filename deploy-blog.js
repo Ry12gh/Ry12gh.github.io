@@ -24,4 +24,4 @@ for (const args of [['generate'], ['deploy']]) {
   if (result.status !== 0) process.exit(result.status ?? 1);
 }
 
-console.log('\nPublished: https://ry12gh.github.io/');
+console.log('\nPublished: https://ryi.wsq127.top/');

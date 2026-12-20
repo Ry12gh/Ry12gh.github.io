@@ -2,7 +2,7 @@
 
 使用 [Hexo](https://hexo.io/zh-cn/) 搭建的个人博客，当前使用 Butterfly 主题，整体是取自动漫插画的粉蓝浅色系。
 
-**公网地址：<https://ry12gh.github.io/>**
+**公网地址：<https://ryi.wsq127.top/>**
 
 ## 本地预览
 
@@ -62,7 +62,7 @@ cd C:\Users\Test\Documents\deepseek-harness\default-workspace\hexo-blog
 
 改完文章或设置后，双击本目录里的 **`deploy-blog.cmd`**，等窗口显示 `Published` 即可。大约一两分钟后刷新：
 
-<https://ry12gh.github.io/>
+<https://ryi.wsq127.top/>
 
 也可以在终端手动运行：
 
@@ -74,7 +74,7 @@ $env:Path = 'E:\新建文件夹;E:\02_软件\git\Git\cmd;' + $env:Path
 
 ## 部署配置
 
-- 公网网址：<https://ry12gh.github.io/>
+- 公网网址：<https://ryi.wsq127.top/>
 - GitHub 仓库：<https://github.com/Ry12gh/Ry12gh.github.io>
 - 发布分支：`main`（里面是生成的网页，不要手动改；下次发布会覆盖）
 - 源码备份分支：`source`（Hexo 源文件；不含 `node_modules` 和生成的 `public`）
